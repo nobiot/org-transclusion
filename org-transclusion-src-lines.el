@@ -31,6 +31,8 @@
              "org-transclusion")
 (declare-function org-transclusion-org-file-p "org-transclusion")
 (declare-function org-transclusion-content-format "org-transclusion")
+(declare-function org-transclusion-add-source-marker "org-transclusion")
+(declare-function org-transclusion-extension-functions-add-or-remove "org-transclusion")
 
 ;;;; Setting up the extension
 

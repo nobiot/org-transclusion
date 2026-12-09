@@ -30,6 +30,11 @@
 
 ;;; Code:
 
+(declare-function org-transclusion-add "org-transclusion")
+(declare-function org-transclusion-at-keyword-p "org-transclusion")
+(declare-function org-transclusion-insert "org-transclusion")
+(declare-function org-transclusion-within-transclusion-p "org-transclusion")
+
 ;; Variables
 
 (defvar org-transclusion-transient-repeat-mode-was-active-p nil)
